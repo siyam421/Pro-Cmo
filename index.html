@@ -1,0 +1,74 @@
+<!DOCTYPE>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Built with AI Studio</title>
+  <meta name="description" content="Build apps from a prompt with Gemini and AI Studio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="orb orb-one"></div>
+  <div class="orb orb-two"></div>
+
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#" aria-label="AI Studio home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2 9.8 8.2 4 6l2.2 5.8L2 14l6.2.8L7 21l5-3.7 5 3.7-1.2-6.2L22 14l-4.2-2.2L20 6l-5.8 2.2L12 2Z"/></svg>
+      </span>
+      <span>AI Studio</span>
+    </a>
+    <a class="nav-button" href="https://aistudio.google.com/apps" target="_blank" rel="noreferrer">Open Studio <span>↗</span></a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span></span> Gemini-powered development</div>
+      <h1>From prompt to<br><span>production.</span></h1>
+      <p class="subtitle">Describe what you want to build. Gemini turns your idea into a working app—fast.</p>
+
+      <form class="prompt-box" id="promptForm">
+        <label class="sr-only" for="promptInput">Describe your app</label>
+        <textarea id="promptInput" rows="3" placeholder="Describe the app you want to build..."></textarea>
+        <div class="prompt-footer">
+          <div class="model"><span class="gemini-dot"></span> Gemini</div>
+          <button type="submit" aria-label="Build app"><span>Build app</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 12 14-7-4 14-3-6-7-1Z"/></svg></button>
+        </div>
+      </form>
+
+      <div class="suggestions" aria-label="Example prompts">
+        <button type="button" data-prompt="A calm habit tracker with weekly progress">Habit tracker</button>
+        <button type="button" data-prompt="A personal finance dashboard with expense charts">Finance dashboard</button>
+        <button type="button" data-prompt="A modern portfolio website for a creative designer">Portfolio website</button>
+      </div>
+    </section>
+
+    <section class="demo" id="demo">
+      <div class="demo-bar">
+        <div class="window-dots"><i></i><i></i><i></i></div>
+        <span>your-app.preview</span>
+        <button id="resetButton" type="button">Reset</button>
+      </div>
+      <div class="demo-content">
+        <div class="demo-copy">
+          <span class="demo-label">Ready to create</span>
+          <h2 id="demoTitle">What will you make?</h2>
+          <p id="demoText">Choose a prompt above or write your own idea.</p>
+        </div>
+        <div class="preview-card">
+          <div class="preview-grid">
+            <div class="preview-stat"><small>Progress</small><strong>78%</strong><span><i></i></span></div>
+            <div class="preview-stat"><small>Created</small><strong>12</strong><span><i></i></span></div>
+          </div>
+          <div class="preview-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
